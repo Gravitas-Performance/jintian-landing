@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nu-Prep ERX · Jintian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#141414; --muted:#6b6b6b; --line:#e4e2dd; --bg:#fbfaf7; --gold:#b8892d; --red:#b3261e; --pick:#fff8e8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"DM Sans",system-ui,sans-serif; }
+  .mock { background:#ffe9a8; font-size:12px; text-align:center; padding:6px 16px; }
+  header { display:flex; align-items:center; justify-content:center; padding:14px 16px; background:var(--ink); }
+  header img { height:28px; }
+  .strip { background:var(--gold); color:#fff; text-align:center; font-weight:700; font-size:14px; padding:9px 16px; letter-spacing:.02em; }
+  main { max-width:1040px; margin:0 auto; padding:16px; display:grid; gap:24px; }
+  @media (min-width:860px) { main { grid-template-columns:1fr 1fr; padding:32px 16px; } }
+  .photo { background:#fff; border:1px solid var(--line); border-radius:14px; display:flex; justify-content:center; padding:16px; }
+  .photo img { width:100%; max-width:420px; height:auto; }
+  h1 { font-size:26px; line-height:1.15; margin:0 0 6px; }
+  .reg { font-size:13px; color:var(--muted); margin:0 0 14px; }
+  .price { display:flex; align-items:baseline; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+  .price b { font-size:28px; }
+  .price s { color:var(--muted); }
+  .tag { background:var(--red); color:#fff; font-size:12px; font-weight:700; padding:3px 8px; border-radius:4px; }
+  ul.ticks { list-style:none; padding:0; margin:0 0 18px; font-size:15px; }
+  ul.ticks li { padding:4px 0 4px 26px; position:relative; }
+  ul.ticks li::before { content:"✓"; position:absolute; left:0; color:var(--gold); font-weight:700; }
+  .label { text-align:center; font-size:13px; font-weight:700; color:var(--muted); margin:0 0 10px; display:flex; align-items:center; gap:10px; }
+  .label::before, .label::after { content:""; flex:1; border-top:1px solid var(--line); }
+  .pack { display:flex; align-items:center; gap:12px; border:1.5px solid var(--line); border-radius:10px; padding:14px; margin-bottom:10px; background:#fff; cursor:pointer; position:relative; }
+  .pack input { width:20px; height:20px; accent-color:var(--ink); margin:0; }
+  .pack .t { flex:1; }
+  .pack .t b { display:block; font-size:16px; }
+  .pack .t small { color:var(--gold); font-weight:500; }
+  .pack .p { text-align:right; }
+  .pack .p b { display:block; font-size:16px; }
+  .pack .p s { font-size:12px; color:var(--muted); }
+  .pack:has(input:checked) { border-color:var(--ink); background:var(--pick); }
+  .badge { position:absolute; top:-10px; right:12px; background:var(--ink); color:#fff; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; }
+  .cta { display:block; width:100%; text-align:center; background:var(--ink); color:#fff; font-weight:700; font-size:17px; letter-spacing:.04em; padding:17px; border-radius:8px; text-decoration:none; margin-top:6px; }
+  .cta.alt { background:#fff; color:var(--ink); border:1.5px solid var(--ink); font-size:15px; padding:13px; margin-top:10px; }
+  .stock { text-align:center; font-size:13px; color:#2e7d32; margin:10px 0 0; }
+  .faq { max-width:720px; margin:8px auto 48px; padding:0 16px; }
+  details { border-bottom:1px solid var(--line); padding:14px 4px; }
+  summary { font-weight:700; cursor:pointer; list-style:none; display:flex; justify-content:space-between; }
+  summary::after { content:"+"; } details[open] summary::after { content:"−"; }
+  details p { color:var(--muted); margin:10px 0 0; font-size:15px; line-height:1.5; }
+  .fine { font-size:12px; color:var(--muted); text-align:center; padding:0 16px 32px; }
+</style>
+</head>
+<body>
+<div class="mock">MOCKUP untuk semakan dalaman · belum untuk iklan</div>
+<header><img src="https://cms.jintian.io/api/media/file/header-logo-mark.svg" alt="Jintian"></header>
+<div class="strip">BELI 1 PERCUMA 1 · selagi stok ada</div>
+
+<main>
+  <div class="photo"><img src="https://cms.jintian.io/api/media/file/shop-main.png" alt="Botol Nu-Prep ERX"></div>
+
+  <div>
+    <h1>Nu-Prep ERX</h1>
+    <p class="reg">Berdaftar KKM · MAL21086072TC · Biotropics Malaysia Berhad</p>
+
+    <div class="price"><b id="price">RM159</b><s id="was">RM180</s><span class="tag">BELI 1 PERCUMA 1</span></div>
+
+    <ul class="ticks">
+      <li>PHYSTA® Tongkat Ali 200 mg + BioKesum® 100 mg</li>
+      <li>1 tablet sehari selepas sarapan</li>
+      <li>Untuk lelaki 35 tahun ke atas</li>
+    </ul>
+
+    <p class="label">Pilih pakej</p>
+
+    <label class="pack">
+      <input type="radio" name="pack" value="1" data-price="159" data-was="180" checked>
+      <span class="t"><b>2 botol</b><small>1 + 1 percuma · bekalan 2 bulan</small></span>
+      <span class="p"><b>RM159</b><s>RM180</s></span>
+    </label>
+    <label class="pack">
+      <input type="radio" name="pack" value="2" data-price="318" data-was="360">
+      <span class="t"><b>4 botol</b><small>2 + 2 percuma · bekalan 4 bulan</small></span>
+      <span class="p"><b>RM318</b><s>RM360</s></span>
+    </label>
+
+    <a class="cta" id="buy" href="https://shopee.com.my/product/1937947977/40636475124">BELI DI SHOPEE</a>
+    <a class="cta alt" id="wa" href="#">Tanya / order melalui WhatsApp</a>
+  </div>
+</main>
+
+<section class="faq">
+  <details><summary>Untuk siapa?</summary><p>Lelaki berumur 35 tahun ke atas yang mahu menyokong tenaga dan vitaliti harian.</p></details>
+  <details><summary>Bagaimana cara ambil?</summary><p>1 tablet sehari bersama makanan, sebaiknya selepas sarapan. Satu botol = 30 tablet = 30 hari.</p></details>
+  <details><summary>Apa bahan aktifnya?</summary><p>PHYSTA® Ekstrak Tongkat Ali 200 mg dan BioKesum® Ekstrak Daun Kesum 100 mg.</p></details>
+  <details><summary>Adakah ia berdaftar?</summary><p>Ya. Nu-Prep ERX berdaftar dengan KKM, nombor MAL21086072TC, oleh Biotropics Malaysia Berhad. Dijual oleh Jintian Wellness Sdn Bhd.</p></details>
+  <details><summary>Cara simpan</summary><p>Simpan di bawah 30°C. Jauhkan dari cahaya dan lembapan.</p></details>
+</section>
+<p class="fine">KKLIU 2511/EXP 31.12.2027</p>
+
+<script>
+  // Mock: the chosen pack updates the headline price. Shopee link is the same listing for both packs until per-pack links exist.
+  document.querySelectorAll('input[name=pack]').forEach(function (r) {
+    r.addEventListener('change', function () {
+      document.getElementById('price').textContent = 'RM' + r.dataset.price;
+      document.getElementById('was').textContent = 'RM' + r.dataset.was;
+    });
+  });
+</script>
+</body>
+</html>
